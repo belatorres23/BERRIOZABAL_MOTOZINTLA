@@ -1,0 +1,67 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo del menú */
+nav {
+    background-color: #333; /* Color de fondo oscuro */
+    padding: 15px;
+}
+
+nav ul {
+    list-style-type: none; /* Quita los puntos de la lista */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Alinea los elementos en horizontal */
+    justify-content: center; /* Centra el menú */
+}
+
+nav li {
+    margin: 0 20px; /* Espacio entre cada botón */
+}
+
+nav a {
+    color: white; /* Color del texto */
+    text-decoration: none; /* Quita el subrayado */
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Efecto al pasar el mouse */
+nav a:hover {
+    color: #ff9900; /* Cambia a color naranja */
+}
+
+/* Estilos básicos para el menú */
+nav {
+    background-color: #333; /* Color de fondo oscuro */
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none;        /* Quita los puntos de la lista */
+    display: flex;           /* Alinea los elementos en fila */
+    justify-content: center; /* Centra el menú */
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0 15px;          /* Espacio entre cada botón */
+}
+
+nav a {
+    text-decoration: none;   /* Quita el subrayado */
+    color: white;            /* Color del texto */
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: 0.3s;        /* Suaviza el cambio de color */
+}
+
+/* Efecto al pasar el mouse */
+nav a:hover {
+    color: #ff9900;          /* Cambia a naranja o el color de tu marca */
+}

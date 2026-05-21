@@ -1,0 +1,283 @@
+/* 1. Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    text-align: justify;
+}
+/* Estilos básicos para el banner */
+header {
+    background-color: #333; /* Color oscuro profesional */
+    color: white;
+    padding: 1rem 0;
+    position: sticky; /* Se queda fijo al hacer scroll */
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px; /* Espacio entre los apartados */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffcc00; /* Color que resalta al pasar el mouse */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+/* 2. Contenedor Maestro (Centra todo el contenido) */
+.contenedor-proyecto {
+    max-width: 1000px;
+    margin: 0 auto; /* Centra el bloque en la página */
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+/* 3. Títulos */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #b3d80d;
+}
+
+.subtitulo {
+    color: #d6d30c;
+    font-style: italic;
+}
+
+/* 4. Galería (Cuadrícula) */
+.galeria-grid {
+    display: grid;
+    /* Crea columnas automáticas de mínimo 220px */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.tarjeta-foto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Evita que la foto se estire */
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+/* 4. Galería (Cuadrícula) */
+.galeria-grid {
+    display: grid;
+    /* Crea columnas automáticas de mínimo 220px */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.tarjeta-foto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Evita que la foto se estire */
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-foto img:hover {
+    transform: translateY(-5px); /* Pequeño salto al pasar el mouse */
+}
+
+/* 5. Descripción (Debajo) */
+.descripcion-seccion {
+    padding: 20px;
+    background-color: #fdfdfd;
+    border-top: 2px solid #3498db;
+}
+
+.descripcion-seccion h2 {
+    margin-bottom: 10px;
+    color: #3498db;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.descripcion-seccion p {
+    margin-bottom: 15px;
+    text-align: justify; /* Hace que el texto se vea más formal */
+}
+
+img {
+    width: 300%;
+    height: 250px;   /* Forzamos una altura igual para todas */
+    object-fit: cover; /* ¡La magia! La imagen llena el espacio sin deformarse */
+}
+
+
+
+.contenedor-carrusel {
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden; /* Evita que las fotos se salgan del cuadro principal */
+}
+
+.carrusel {
+    display: flex;
+    overflow-x: auto;         /* Permite el scroll horizontal */
+    scroll-snap-type: x mandatory; /* Hace que las fotos "salten" al centro */
+    gap: 10px;
+    padding: 10px;
+    scrollbar-width: none;    /* Oculta la barra de scroll en Firefox */
+}
+
+/* Oculta la barra de scroll en Chrome y Safari */
+.carrusel::-webkit-scrollbar {
+    display: none;
+}
+
+.foto-carrusel {
+    flex: 0 0 100%;           /* Cada foto ocupa el 100% del ancho */
+    scroll-snap-align: center; /* Alinea la foto al centro al deslizar */
+}
+
+.foto-carrusel img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Estilo para el texto de abajo */
+.descripcion {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+}
+
+
+.titulo-personalizado {
+    color: rgb(207, 228, 18); /* Puedes usar nombres de colores, HEX o RGB */
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.logo-img {
+    height: 60px; /* Ajusta el tamaño a tu gusto */
+    width: auto;  /* Mantiene la proporción */
+    display: block;
+    transition: transform 0.3s;
+}
+
+/* Efecto opcional: el logo se agranda un poco al pasar el mouse */
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+/* Ajuste para que el menú y el logo se alineen verticalmente */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column; /* Pone el logo arriba y el menú abajo */
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Estilos generales */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2d5a27; /* Verde bosque */
+    padding: 15px 5%;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* Efecto al pasar el mouse */
+.nav-links a:hover {
+    color: white;
+    background-color: #417d3a;
+}
+
+/* Pestaña activa (donde el usuario está parado) */
+.nav-links a.active {
+    color: white;
+    border-bottom: 2px solid #f1c40f; /* Detalle en amarillo */
+}
